@@ -11,12 +11,6 @@
 <style>
 
 
-  /* ============================================================
-     ✏️ EDIT ME — SKIN (the area around the white binder)
-     Put any image URL or local file path inside url('...').
-     e.g. url('images/lace-skin.jpg') or url('https://.../skin.gif')
-     If the image can't load, the pink polka-dot pattern shows instead.
-     ============================================================ */
   :root{
     --skin-image: url('media/whitebg.jpg');
     /*--skin-image: None; */
@@ -422,7 +416,10 @@ const BASE_W=800, BASE_H=400;   // board coordinates (scaled to fit the box)
 // ✏️ your stickers: src = image path, x/y = position on the 800×400 board, w = width, angle = tilt
 // add photo:true ONLY for real photos (white polaroid border) — on transparent PNGs it draws a white box
 const STICKERS=[
-  {src:'media/heart-brooch.png',  x:150, y:130, w:100, angle: -6},
+  {src:'media/heart-brooch.png',  x:230, y:250, w:100, angle: -6},
+  {src:'media/909.png', x:90, y: 80, angle: 3},
+  {src:'media/2254.png', x: 100, y: 300, angle: 5},
+  {src:'media/2291.png', x: 300, y: 90, angle: 1}
 ];
 
 let board;
@@ -430,8 +427,7 @@ let board;
 // ✏️ animated GIF stickers — x/y/w are percentages of the board (x:50,y:50 = center), angle in degrees
 const GIF_STICKERS=[
   {src:'media/gifs/karina.gif', x:50, y:62, w:16, angle:0},
-  {src:'media/gifs/winrina.gif', x:75, y:42, w:20, angle: 1}
-  // {src:'media/another.gif', x:20, y:30, w:12},
+  {src:'media/gifs/winrina.gif', x:75, y:42, w:20, angle: 1},
 ];
 
 // GIFs can't live on the Fabric canvas (it would freeze them on frame 1),
